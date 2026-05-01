@@ -1,0 +1,711 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+.topbar {
+    background: linear-gradient(90.09deg, #3800AF 0%, #BF7204 97.52%, #C27500 100%, #C27500 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    padding: 20px;
+}
+
+.topbar__text {
+    width: 166px;
+    font-family: "Comfortaa";
+    font-weight: 400;
+    font-size: 16px;
+    color: #fff;
+}
+
+.navbar {
+    background: rgba(1, 3, 5, 1);
+    backdrop-filter: blur(15px);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar__logo {
+    display: flex;
+    align-items: flex-end;
+    gap: 5px;
+}
+
+.navbar__logo img {
+    width: 103px;
+    height: 42px;
+}
+
+.navbar__logo span {
+    font-family: "Comfortaa";
+    font-weight: 700;
+    font-size: 18px;
+    color: #fff;
+}
+
+.navbar__list {
+    list-style: none;
+    display: flex;
+
+}
+
+.navbar__link {
+    position: relative;
+    display: block;
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-size: 14px;
+    color: #fff;
+    text-decoration: none;
+    padding: 43px 15px;
+}
+
+.navbar__link:hover {
+    color: #ED8E00;
+}
+
+.navbar__link::before {
+    content: "";
+    display: block;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #ED8E00;
+    width: 0;
+    transition: .3s;
+}
+
+.navbar__link:hover::before {
+    width: 100%;
+}
+
+/* main */
+/* intro start */
+
+.intro {
+    position: relative;
+    max-height: 640px;
+    height: 100%;
+}
+
+.intro__bg {
+    max-height: 640px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.intro__content {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #070F19BF;
+}
+
+.intro__content .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.intro__title {
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 64px;
+    color: #fff;
+}
+
+.intro__text {
+    max-width: 570px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #fff;
+    text-align: justify;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.intro__btns {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.intro__watch {
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 14px;
+    color: #000;
+    padding: 17px 48px;
+    border-radius: 4px;
+    background: #F18128;
+    border: none;
+    cursor: pointer;
+}
+
+.intro__download {
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 14px;
+    color: #fff;
+    padding: 17px 48px;
+    border-radius: 4px;
+    background: #040D1F;
+    border: none;
+    cursor: pointer;
+}
+
+/* intro end */
+/* film start */
+.films {
+    background: #040D1F;
+    padding: 60px 0 77px;
+}
+
+.section__title {
+    font-family: "Comfortaa";
+    font-weight: 400;
+    font-size: 36px;
+    color: #F18128;
+    display: inline-block;
+    margin-bottom: 55px;
+}
+
+.section__title::after {
+    content: "";
+    display: block;
+    height: 2px;
+    width: 100%;
+    background: #F18128;
+    margin-top: 10px;
+}
+
+.film__cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.film__card {
+    position: relative;
+    width: 255px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.film__bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.film__box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(241, 129, 40, 0.35) 0%, rgba(0, 0, 0, 0.71) 51.04%, rgba(7, 15, 25, 0.8) 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 54px 15px 18px;
+}
+
+.film__duration {
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 10px;
+    color: #fff;
+    border-radius: 9px;
+    border: 1px solid #fff;
+    padding: 7px 28px;
+    margin-top: 12px;
+    margin-bottom: 30px;
+}
+
+.film__title {
+    font-family: "Comfortaa";
+    font-weight: 400;
+    font-size: 22px;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.film__text {
+    font-family: "Roboto";
+    font-size: 14px;
+    line-height: 21px;
+    color: #fff;
+}
+
+/* film end */
+
+/* video start */
+
+.video {
+    height: 500px;
+    position: relative;
+    display: flex;
+    justify-content: end;
+}
+
+.video__bg {
+    height: 100%;
+}
+
+.video__box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #DEF7FF 0%, #F4FCFF 45.64%, rgba(255, 255, 255, 0) 100.72%);
+    padding: 42px 0;
+}
+
+.video__image {
+    max-width: 445px;
+}
+
+.video__text {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    text-align: justify;
+    color: #000;
+    max-width: 558px;
+    margin-top: 50px;
+    margin-bottom: 55px;
+}
+
+.video__btn {
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 14px;
+    color: #000;
+    padding: 17px 48px;
+    border-radius: 4px;
+    background: #F18128;
+    border: none;
+    cursor: pointer;
+}
+
+/* video end */
+/* collect start */
+
+.collect {
+    background: #040D1F;
+    padding-top: 60px;
+}
+
+.collect__cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.collect__card {
+    max-width: 350px;
+    width: 100%;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+}
+
+.collect__bg {
+    width: 100%;
+    height: 100%;
+}
+
+.collect__box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(270deg, rgba(7, 15, 25, 0.56) 0%, rgba(49, 114, 9, 0.56) 100%);
+    padding: 7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.collect__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.collect__text {
+    font-family: "Comfortaa";
+    font-weight: 700;
+    font-size: 20px;
+    color: #fff;
+}
+
+/* collect end */
+/* series start */
+.series {
+    background: #040D1F;
+    padding: 63px 0;
+}
+
+.series__cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 180px);
+    grid-gap: 30px;
+}
+
+.series__card {
+    position: relative;
+}
+
+.series__card:nth-child(1) {
+    grid-column: span 4;
+    grid-row: span 2;
+}
+
+.series__card:nth-child(2) {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.series__bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+.series__box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(95.68deg, rgba(35, 35, 35, 0.8) 10.86%, rgba(11, 11, 11, 0.6) 110.86%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 22px;
+}
+
+.series__title {
+    font-family: "Comfortaa";
+    font-weight: 700;
+    font-size: 40px;
+    color: #fff;
+}
+
+.series__text {
+    font-family: "Comfortaa";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #fff;
+    text-align: center;
+    margin: 27px 0 30px;
+}
+
+.series__watch {
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 14px;
+    color: #000;
+    padding: 17px 48px;
+    border-radius: 4px;
+    background: #F18128;
+    border: none;
+    cursor: pointer;
+}
+
+.series__info {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(95.68deg, rgba(35, 35, 35, 0.8) 10.86%, rgba(11, 11, 11, 0.6) 110.86%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 22px;
+}
+
+.series__card-title {
+    font-family: "Comfortaa";
+    font-weight: 700;
+    font-size: 24px;
+    color: #fff;
+    margin-top: 20px;
+}
+
+/* series end */
+
+/* footer start */
+.footer{
+    background: linear-gradient(90deg, #FF8C30 0%, #9F4700 100%);
+    padding: 24px 0;
+}
+.footer .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer__box{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.footer__text{
+    font-family: "Comfortaa";
+    font-weight: 700;
+    font-size: 18px;
+    color: #fff;
+}
+/* footer end */
+
+@media (max-width:1200px) {
+    .container{
+        max-width: 960px;
+    }
+    .film__cards{
+        gap: 20px;
+    }
+    .collect__cards{
+        gap: 20px;
+    }
+    .series__cards{
+        gap: 20px;
+    }
+}
+@media (max-width:992px) {
+    .container{
+        max-width: 720px;
+    }
+    .topbar{
+        padding: 14px;
+        gap: 14px;
+    }
+    .navbar .container{
+        flex-direction: column;
+        padding-top: 14px;
+    }
+    .navbar__link{
+        padding: 18px 14px;
+    }
+    .intro{
+        height: 560px;
+    }
+    .intro__title{
+        font-size: 48px;
+    }
+    .film__cards{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .film__card{
+        max-width: 330px;
+        width: calc(100% - 15px);
+    }
+    .collect__cards{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .collect__card{
+        max-width: calc(100% - 15px);
+    }
+    .video{
+        height: 400px;
+    }
+    .video__bg{
+        height: 100%;
+        object-fit: cover;
+    }
+    .video__box{
+        padding: 30px 0;
+    }
+    .video__text{
+        margin: 30px 0;
+    }
+    .series__cards{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .series__card{
+        grid-column: auto;
+        grid-row: auto;
+        height: 360px;
+    }
+    .series__card:nth-child(1){
+        grid-column: span 2;
+    }
+}
+@media (max-width:768px) {
+    .container{
+        max-width: 540px;
+    }
+    .topbar__text{
+        width: auto;
+        font-size: 14px;
+    }
+    .navbar__list{
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .navbar__link{
+        padding: 14px 12px;
+    }
+    .navbar__logo img{
+        width: 80px;
+        height: 30px;
+    }
+    .navbar__logo span{
+        font-size: 14px;
+    }
+    .intro{
+        height: 460px;
+    }
+    .intro__title{
+        font-size: 38px;
+    }
+    .intro__text{
+        font-size: 14px;
+        line-height: 21px;
+        margin-top: 20px;
+        margin-bottom: 30px;
+    }
+    .intro__btns{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .intro__watch{
+        padding: 14px 34px;
+    }
+    .intro__download{
+        padding: 14px 34px;
+    }
+    .video__btn{
+        padding: 14px 34px;
+    }
+    .series__watch{
+        padding: 14px 34px;
+    }
+    .films{
+        padding: 45px 0;
+    }
+    .collect{
+        padding: 45px 0;
+    }
+    .series{
+        padding: 45px 0;
+    }
+    .section__title{
+        font-size: 30px;
+        margin-bottom: 35px;
+    }
+    .film__card{
+        width: 100%;
+        max-width: 360px;
+    }
+    .film__box{
+        padding-top: 30px;
+    }
+    .series__title{
+        font-size: 30px;
+    }
+    .series__text{
+        margin: 15px 0 15px;
+        font-size: 14px;
+    }
+    .video__image{
+        max-width: 330px;
+    }
+    .video__text{
+        font-size: 14px;
+        margin: 15px 0;
+    }
+    .footer .container{
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+@media (max-width:576px) {
+    .intro{
+        height: 350px;
+    }
+    .intro__title{
+        font-size: 30px;
+    }
+    .intro__text{
+        margin: 15px 0;
+    }
+    .films{
+        padding: 30px 0;
+    }
+    .section__title{
+        margin-bottom: 25px;
+    }
+    .film__card{
+        max-height: 350px;
+    }
+    .film__bg{
+        object-position: top;
+    }
+    .video__box{
+        background: rgba(255, 255, 255, 0.8);
+    }
+    .series__cards{
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+    .series__card:nth-child(1){
+        grid-column: span 1;
+    }
+    .series__card:nth-child(2){
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+    .series__text{
+        max-height: 100px;
+        overflow: hidden;
+    }
+    .video{
+        height: 350px;
+    }
+    .video__text{
+        max-height: 100px;
+        overflow: hidden;
+    }
+    .series__card{
+        height: 260px;
+    }
+}
